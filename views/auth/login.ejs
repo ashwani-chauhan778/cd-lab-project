@@ -1,0 +1,16 @@
+<%- include('../partials/header') %>
+
+<h1>Login</h1>
+
+<form action="/login" method="POST" class="form-box">
+  <label>Username</label>
+  <input type="text" name="username" required />
+
+  <label>Password</label>
+  <input type="password" name="password" required />
+
+  <button type="submit" class="btn">Login</button>
+  <p>New here? <a href="/register">Register</a></p>
+</form>
+
+<%- include('../partials/footer') %>

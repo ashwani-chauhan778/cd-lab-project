@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CD Lab App</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="/courses" class="brand">📚 CourseApp</a>
+  <div class="nav-links">
+    <a href="/courses">All Courses</a>
+    <% if (currentUser) { %>
+      <a href="/courses/new">+ New Course</a>
+      <span class="user-name">👤 <%= currentUser.username %></span>
+      <a href="/logout">Logout</a>
+    <% } else { %>
+      <a href="/login">Login</a>
+      <a href="/register">Register</a>
+    <% } %>
+  </div>
+</nav>
+
+<div class="container">
+  <% if (success.length) { %>
+    <div class="flash success"><%= success %></div>
+  <% } %>
+  <% if (error.length) { %>
+    <div class="flash error"><%= error %></div>
+  <% } %>
